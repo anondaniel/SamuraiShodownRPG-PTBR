@@ -7,7 +7,7 @@ Tradução para português brasileiro de **Samurai Shodown RPG** (Shinsetsu Samu
 ![telas](imagens/mosaico.png)
 
 ## Baixar o patch
-Na página de [Releases](https://github.com/anondaniel/SamuraiShodownRPG-PTBR/releases), ou direto na pasta [`patch/`](patch/): `SSRPG_PTBR_beta3.xdelta` + `LEIAME.txt` (passo a passo e hashes) + `.bat`.
+Na página de [Releases](https://github.com/anondaniel/SamuraiShodownRPG-PTBR/releases), ou direto na pasta [`patch/`](patch/): `SSRPG_PTBR_beta4.xdelta` + `LEIAME.txt` (passo a passo e hashes) + `.bat`.
 
 Este repositório **não contém o jogo nem o patch em inglês**. Use o seu dump Redump e aplique primeiro o patch em inglês v1.10 (romhacking.net); os autores pedem que não se distribuam versões já aplicadas.
 
@@ -15,16 +15,17 @@ Este repositório **não contém o jogo nem o patch em inglês**. Use o seu dump
 |---|---|
 | Original (Redump) | `6D0FAABA` |
 | Depois do patch em inglês v1.10 | `7AB83E03` |
-| Depois deste patch (PT-BR beta 3) | `AE1A3A97` |
+| Depois deste patch (PT-BR beta 4) | `B292EC05` |
 
-## O que está traduzido (beta 3)
+## O que está traduzido (beta 4)
 - Toda a história (todos os diálogos), com acentos.
-- Mensagens de luta e a introdução "1788...".
+- Mensagens de luta, a introdução "1788..." e as frases a pincel da abertura.
 - Tela-título com arte nova, abas do menu, Nível, atributos (FOR, ATQ, SOR, VEL, DEF, ESQ) e tela de Ajustes.
 - Nomes dos inimigos (120 traduzidos).
 - Seleção de personagem e capítulo, controle, save/load, lojas, ferreiro, itens, equipamentos, efeitos e lugares.
-- Ainda em inglês: frases a pincel da abertura, rótulos da tela de Golpes e os nomes dos ataques dos inimigos. Os nomes dos golpes ficam em inglês de propósito.
+- Ainda em inglês: tela de créditos da versão em inglês, rótulos da tela de Golpes e os nomes dos ataques dos inimigos. Os nomes dos golpes ficam em inglês de propósito.
 - Extra: START liga e desliga as lutas aleatórias no mapa.
+- Beta 4 corrige a abertura do beta 3 (a arte do título aparecia por trás das cenas e alguns cenários saíam em blocos pretos).
 
 Testado no MAME e no Nintendo Switch (RetroArch, núcleo NeoCD).
 
